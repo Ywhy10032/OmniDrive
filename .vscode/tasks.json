@@ -1,0 +1,22 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build",
+            "type": "cmake",
+            "command": "build",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "flash",
+            "type": "shell",
+            "command": "openocd -f openocd.cfg -c \"program ${workspaceFolder}/build/Debug/OmniDrive.elf verify reset exit\"",
+            "group": "build",
+            "problemMatcher": []
+        }
+    ]
+}
